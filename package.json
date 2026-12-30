@@ -14,27 +14,22 @@
   "dependencies": {
     "@workos-inc/node": "11.0.0",
     "hono": "4.13.28",
-    "lucide-react": "1.92.0",
+    "lucide-react": "1.96.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-router-dom": "7.18.7"
+    "react-router-dom": "7.18.8"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "1.72.2",
-    "@cloudflare/workers-types": "5.20261214.1",
+    "@cloudflare/vite-plugin": "1.72.4",
+    "@cloudflare/workers-types": "5.20261217.1",
     "@types/node": "24.19.5",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.3.1",
-    "oxlint": "1.98.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "oxlint": "1.99.0",
     "typescript": "~6.0.3",
-    "vite": "8.4.4",
-    "wrangler": "4.173.1"
+    "vite": "8.4.5",
+    "wrangler": "4.177.0"
   },
-  "packageManager": "pnpm@9.15.9+sha512.68046141893c66fad01c079231128e9afb89ef87e2691d69e4d40eee228988295fd4682181bae55b58418c3a253bde65a505ec7c5f9403ece5cc3cd37dcf2531",
-  "pnpm": {
-    "overrides": {
-      "rolldown": "1.5.0"
-    }
-  }
+  "packageManager": "pnpm@9.15.9+sha512.68046141893c66fad01c079231128e9afb89ef87e2691d69e4d40eee228988295fd4682181bae55b58418c3a253bde65a505ec7c5f9403ece5cc3cd37dcf2531"
 }
